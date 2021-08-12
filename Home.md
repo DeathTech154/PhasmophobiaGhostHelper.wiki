@@ -4,7 +4,8 @@ Phasmophobia Ghost Helper Tool is a simple overlay tool to aid new and veteran p
 It boasts a system to help find the right ghost by:
  - Marking a piece of evidence as confirmed (Green)
  - Marking a piece of evidence as plausible/suspected (Yellow)
- - Marking a piece of evidence as excluded (Red)
+ - Marking a piece of evidence as excluded (Bright Red)
+ - Ghost types marked dark red are confirmed excluded by your cofirmed (green) evidence
 
 It also provides a hover over system for the ghost's name labels to show you exactly what particual evidences you need to prove which ghost it is.
 This will aid users in focusing on that more reliable piece of evidence they are waiting on.
