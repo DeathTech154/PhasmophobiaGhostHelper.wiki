@@ -1,4 +1,4 @@
-Latest v1.0.0.0
+Latest Tool Version: v1.0.0.0
 
 # Changelog
 
