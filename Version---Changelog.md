@@ -1,4 +1,4 @@
-Latest Tool Version: v1.1.1.5
+Latest Tool Version: v1.1.1.7
 
 # Changelog
 
@@ -21,3 +21,10 @@ Added new function:
  4. "Freezing" excludes "Spirit Box"
  5. "Writing" excludes "D.O.T.S"
  6. "D.O.T.S" excludes "Writing"
+
+## V1.1.1.7 - HOTFIX + Right click clear
+Includes 1.1.1.6:
+- Fixed Spirit ghost not showing up with evidence due to mistype.
+
+1.1.1.7 Upgrades:
+- Right / scroll button clicking an evidence now will clear it so you don't have to repeat click.
